@@ -1,40 +1,45 @@
 # Hi there, I'm Abid Hasan 👋
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=your-github-username&label=Profile%20views&color=0e75b6&style=flat" alt="your-github-username" />
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=abid-hasan491&label=Profile%20views&color=0e75b6&style=flat)
 
-### 👨‍💻 About Me
+### 🙋‍♂️ About Me
 - 🎓 **Diploma in Engineering** student in the **Computer Science and Technology (CST)** department.
-- 🛡️ Experienced in **Network Security** (1+ year) and passionate about Cybersecurity.
-- 🌐 Transitioning into **Web Development** (HTML, CSS, JavaScript, Python).
-- ⚙️ Interested in **IoT** and **Embedded Systems**.
-- 👕 Entrepreneur: Founder of **Alaric** (Clothing Brand).
+- 🛡️ Skilled in **Computer Networking & Network Security** (Still Learning) — completed industrial attachment in Networking & System Administration.
+- 🌐 Basic knowledge of **Web Development** (HTML, CSS, JavaScript, Python/Flask).
+- 🤖 Proficient in **AI Utilization & AI-Assisted Workflows** (Prompt Engineering & leveraging AI tools to build and solve problems faster).
+- ⚙️ Interested in **IoT, Embedded Systems**, and **System Administration**.
+
 
 ---
 
-### 🛠 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Network_Security-000000?style=for-the-badge&logo=fortinet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-</p>
+### 🛠️ Tech Stack & Skills
+
+**Networking & Systems:**
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Network Security](https://img.shields.io/badge/Network%20Security-000000?style=for-the-badge&logo=wireshark&logoColor=white)
+
+**Web Basics & Programming:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**AI & Others:**
+![AI Utilization](https://img.shields.io/badge/AI%20Tools%20%26%20Prompting-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ---
 
 ### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=tokyonight" alt="Abid's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=tokyonight" alt="Top Languages" height="170" />
-</p>
+
+![Abid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abid-hasan491&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abid-hasan491&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ### 🤝 Connect with Me
-<p align="left">
-<a href="https://linkedin.com/in/your-linkedin-username" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Abid Hasan" height="30" width="40" /></a>
-<a href="mailto:abidsikder70@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="abidsikder70@gmail.com" height="30" width="40" /></a>
-</p>
+
+[![Email](https://img.shields.io/badge/Gmail-abidsikder70@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abidsikder70@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Abidhasan07.me-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Abidhasan07.me)
