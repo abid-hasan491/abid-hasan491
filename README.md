@@ -3,7 +3,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=abid-hasan491&label=Profile%20views&color=0e75b6&style=flat)
 
 ### 🙋‍♂️ About Me
-- 🎓 **Diploma in Engineering** student in the **Computer Science and Technology (CST)** department.
+- 🎓 **Diploma in Engineering** student in the **Computer Science and Technology (CST)** department.8th/Final Semester
 - 🛡️ Skilled in **Computer Networking & Network Security** (Still Learning) — completed industrial attachment in Networking & System Administration.
 - 🌐 Basic knowledge of **Web Development** (HTML, CSS, JavaScript, Python/Flask).
 - 🤖 Proficient in **AI Utilization & AI-Assisted Workflows** (Prompt Engineering & leveraging AI tools to build and solve problems faster).
